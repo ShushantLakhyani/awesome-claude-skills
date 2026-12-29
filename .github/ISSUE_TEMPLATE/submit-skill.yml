@@ -1,0 +1,25 @@
+name: Submit a skill
+description: Made one or found one? Send it over.
+title: "Skill: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to the skill's folder on GitHub
+      placeholder: https://github.com/owner/repo/tree/main/skills/name
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What did it do for you?
+      description: One or two honest sentences. This issue is public, so no private details.
+    validations:
+      required: true
+  - type: dropdown
+    id: mine
+    attributes:
+      label: Did you make it?
+      options: ["No, I just like it", "Yes, it's mine"]
+    validations:
+      required: true

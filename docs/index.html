@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Awesome Claude Skills: search every skill</title>
+<meta name="description" content="Search Claude skills by what you want to get done, then install one with a single line. Free, open source, updated daily.">
+<meta property="og:title" content="Awesome Claude Skills">
+<meta property="og:description" content="Find a Claude skill that works, and install it in one line.">
+<meta property="og:image" content="https://shushantlakhyani.github.io/awesome-claude-skills/preview.png">
+<meta property="og:url" content="https://shushantlakhyani.github.io/awesome-claude-skills/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" href="feed.xml" title="New skills">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./">Awesome Claude Skills</a>
+  <nav><a href="feed.xml">RSS</a><a href="https://github.com/ShushantLakhyani/awesome-claude-skills/issues/new?template=submit-skill.yml">Submit a skill</a><a class="star" href="https://github.com/ShushantLakhyani/awesome-claude-skills">Star on GitHub</a></nav>
+</header>
+<main>
+  <h1>What do you want Claude to be great at?</h1>
+  <input id="q" type="search" placeholder="Try pdf, slow query, landing page" aria-label="Search skills" autocomplete="off" spellcheck="false">
+  <div class="filters">
+    <label>Category <select id="cat"><option value="">All</option></select></label>
+    <label>Sort <select id="sort"><option value="new">Newest</option><option value="name">Name</option></select></label>
+    <label class="check"><input id="nocode" type="checkbox"> No code files</label>
+  </div>
+  <p id="status" role="status">Loading skills…</p>
+  <ul id="list"></ul>
+  <noscript><p>Search needs JavaScript. You can read the <a href="https://github.com/ShushantLakhyani/awesome-claude-skills#browse-by-category">full list on GitHub</a> instead.</p></noscript>
+</main>
+<footer>
+  <p>Read a skill's source before you install it. The scan catches obvious problems, not every problem.</p>
+  <p>Independent project, not affiliated with Anthropic. No cookies, no tracking. <a href="https://github.com/ShushantLakhyani/awesome-claude-skills/blob/main/PRIVACY.md">Privacy</a> <a href="https://github.com/ShushantLakhyani/awesome-claude-skills/blob/main/DISCLAIMER.md">Disclaimer</a> <a href="https://github.com/ShushantLakhyani/awesome-claude-skills/blob/main/SECURITY.md">Security</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

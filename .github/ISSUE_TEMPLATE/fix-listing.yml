@@ -1,0 +1,17 @@
+name: Fix or remove a listing
+description: Wrong details, a dangerous skill, or it's yours and you want it gone.
+title: "Listing: "
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Which skill?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change?
+      description: This issue is public, so no private details.
+    validations:
+      required: true

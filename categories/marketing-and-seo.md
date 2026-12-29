@@ -1,0 +1,15 @@
+# Marketing and SEO
+
+Traffic, copy and conversions. [Back to the full list](../README.md) or [search everything](https://shushantlakhyani.github.io/awesome-claude-skills/).
+
+## seo-audit
+
+Works through why a site isn't ranking, from crawling and speed to titles and content, and tells you what to fix first.
+
+Try saying: *Audit my site and tell me why my traffic dropped*
+
+```bash
+npx skills add coreyhaines31/marketingskills --skill seo-audit -a claude-code
+```
+
+[Source](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/seo-audit) by coreyhaines31/marketingskills. MIT. No code files. Checked at [47035bb](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/seo-audit) on 2026-12-29.
