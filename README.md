@@ -9,7 +9,7 @@
 [![Search every Claude skill](docs/preview.png)](https://shushantlakhyani.github.io/awesome-claude-skills/)
 
 <!-- count:start -->
-**10 skills and counting.** Last update: 2026-12-29. Links last checked: 2026-12-29.
+**20 skills and counting.** Last update: 2026-12-30. Links last checked: 2026-12-30.
 <!-- count:end -->
 
 </div>
@@ -25,16 +25,16 @@ If it saves you an hour, star it so you can find it again.
 <!-- latest:start -->
 | Skill | What it does for you | By | License |
 | :-- | :-- | :-- | :-- |
-| [**frontend-design**](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design) | Gives Claude the eye of a design lead, so your pages get their own type, color and layout instead of that same AI look. | anthropics | Apache-2.0 |
-| [**skill-creator**](https://github.com/anthropics/skills/tree/HEAD/skills/skill-creator) | Walks you through building your own skill, testing it on real prompts and improving it until it holds up. | anthropics | Apache-2.0 |
-| [**pdf**](https://github.com/anthropics/skills/tree/HEAD/skills/pdf) | Handles the PDF chores: merge, split, rotate, pull out text and tables, fill in forms, and read scanned pages. | anthropics | Apache-2.0 |
-| [**systematic-debugging**](https://github.com/obra/superpowers/tree/HEAD/skills/systematic-debugging) | Stops Claude from guessing at fixes. It has to find the root cause first, then change one thing and prove it worked. | obra | MIT |
-| [**grilling**](https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/grilling) | Claude interviews you about your plan, question by question, until the weak spots are out in the open. | mattpocock | MIT |
-| [**vercel-react-best-practices**](https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/react-best-practices) | Vercel's own performance rules for React and Next.js, sorted by impact, so Claude fixes the slow stuff that matters first. | vercel-labs | MIT |
-| [**differential-review**](https://github.com/trailofbits/skills/tree/HEAD/plugins/differential-review/skills/differential-review) | A security review of a code change: what it touches, what it could break, whether tests cover it, and a written report. | trailofbits | CC-BY-SA-4.0 |
-| [**supabase-postgres-best-practices**](https://github.com/supabase/agent-skills/tree/HEAD/skills/supabase-postgres-best-practices) | Postgres know-how from the Supabase team covering slow queries, indexes, table design and access rules. Works with any Postgres. | supabase | MIT |
-| [**seo-audit**](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/seo-audit) | Works through why a site isn't ranking, from crawling and speed to titles and content, and tells you what to fix first. | coreyhaines31 | MIT |
-| [**scientific-visualization**](https://github.com/K-Dense-AI/scientific-agent-skills/tree/HEAD/skills/scientific-visualization) | Makes honest, readable, publication-ready figures in Python, with checks for color contrast, uncertainty and export settings. | K-Dense-AI | MIT |
+| [**humanizer**](https://github.com/blader/humanizer/tree/HEAD/skills/humanizer) | Takes a draft that sounds like a robot wrote it and makes it sound like you again, without changing your facts, numbers or point. | blader | MIT |
+| [**internal-comms**](https://github.com/anthropics/skills/tree/HEAD/skills/internal-comms) | Gives your work updates, company newsletters and FAQ answers a clear shape, so you're not staring at a blank page on Friday afternoon. | anthropics | Apache-2.0 |
+| [**canvas-design**](https://github.com/anthropics/skills/tree/HEAD/skills/canvas-design) | Makes posters and other still artwork as PNG or PDF files, starting from a short design idea and then drawing it out. | anthropics | Apache-2.0 |
+| [**mcp-builder**](https://github.com/anthropics/skills/tree/HEAD/skills/mcp-builder) | A step by step guide for building an MCP server in Python or TypeScript, so Claude can work with a service or API you care about. | anthropics | Apache-2.0 |
+| [**teach**](https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/teach) | Turns a folder into your own little classroom, with short lessons, quizzes and notes on what you've learned so far. | mattpocock | MIT |
+| [**cold-email**](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/cold-email) | Helps you write short cold emails and follow-ups that sound like a person, and keep them out of the spam folder. | coreyhaines31 | MIT |
+| [**pricing**](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/pricing) | Helps you decide what to charge for software, how to split your plans, and how to raise prices without upsetting customers. | coreyhaines31 | MIT |
+| [**test-driven-development**](https://github.com/obra/superpowers/tree/HEAD/skills/test-driven-development) | Keeps Claude honest about testing: it writes a failing test first, watches it fail, and only then writes the code to make it pass. | obra | MIT |
+| [**playwright-cli**](https://github.com/microsoft/playwright-cli/tree/HEAD/skills/playwright-cli) | Lets Claude drive a real browser from the command line to click through your site, fill in forms and take screenshots. Needs the Playwright CLI. | microsoft | Apache-2.0 |
+| [**fp-check**](https://github.com/trailofbits/skills/tree/HEAD/plugins/fp-check/skills/fp-check) | Checks whether a reported security bug is real by tracing how input reaches it, then gives a true or false positive verdict with evidence. | trailofbits | CC-BY-SA-4.0 |
 <!-- latest:end -->
 
 ## Browse by category
@@ -42,16 +42,19 @@ If it saves you an hour, star it so you can find it again.
 <!-- categories:start -->
 | Category | Skills | For when you want |
 | :-- | --: | :-- |
-| [AI and Agents](categories/ai-and-agents.md) | 1 | Build agents, MCP servers, prompts and more skills |
+| [AI and Agents](categories/ai-and-agents.md) | 2 | Build agents, MCP servers, prompts and more skills |
+| [Business and Finance](categories/business-and-finance.md) | 1 | Sales, operations, planning and money |
 | [Data and Databases](categories/data-and-databases.md) | 1 | SQL, schemas, pipelines and analysis |
-| [Debugging and Testing](categories/debugging-and-testing.md) | 1 | Find the bug, prove the fix |
+| [Debugging and Testing](categories/debugging-and-testing.md) | 2 | Find the bug, prove the fix |
 | [Design and Frontend](categories/design-and-frontend.md) | 1 | Interfaces that don't look like a template |
-| [Development](categories/development.md) | 1 | Frameworks, languages and code quality |
+| [Development](categories/development.md) | 2 | Frameworks, languages and code quality |
 | [Documents and Office](categories/documents-and-office.md) | 1 | PDFs, Word, Excel and slides |
-| [Marketing and SEO](categories/marketing-and-seo.md) | 1 | Traffic, copy and conversions |
-| [Planning and Productivity](categories/planning-and-productivity.md) | 1 | Think it through before you build it |
+| [Marketing and SEO](categories/marketing-and-seo.md) | 2 | Traffic, copy and conversions |
+| [Media and Creative](categories/media-and-creative.md) | 1 | Video, images, audio and art |
+| [Planning and Productivity](categories/planning-and-productivity.md) | 2 | Think it through before you build it |
 | [Research and Science](categories/research-and-science.md) | 1 | Papers, experiments and figures |
-| [Security](categories/security.md) | 1 | Reviews, audits and safer code |
+| [Security](categories/security.md) | 2 | Reviews, audits and safer code |
+| [Writing and Content](categories/writing-and-content.md) | 2 | Drafts, docs and editing |
 <!-- categories:end -->
 
 ## What's a skill?

@@ -2,6 +2,18 @@
 
 Traffic, copy and conversions. [Back to the full list](../README.md) or [search everything](https://shushantlakhyani.github.io/awesome-claude-skills/).
 
+## cold-email
+
+Helps you write short cold emails and follow-ups that sound like a person, and keep them out of the spam folder.
+
+Try saying: *Write a three email sequence to offer our bookkeeping service to dentists.*
+
+```bash
+npx skills add coreyhaines31/marketingskills --skill cold-email -a claude-code
+```
+
+[Source](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/cold-email) by coreyhaines31/marketingskills. MIT. No code files. Checked at [47035bb](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/cold-email) on 2026-12-30.
+
 ## seo-audit
 
 Works through why a site isn't ranking, from crawling and speed to titles and content, and tells you what to fix first.
