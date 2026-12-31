@@ -9,7 +9,7 @@
 [![Search every Claude skill](docs/preview.png)](https://shushantlakhyani.github.io/awesome-claude-skills/)
 
 <!-- count:start -->
-**20 skills and counting.** Last update: 2026-12-30. Links last checked: 2026-12-30.
+**30 skills and counting.** Last update: 2026-12-31. Links last checked: 2026-12-31.
 <!-- count:end -->
 
 </div>
@@ -25,16 +25,16 @@ If it saves you an hour, star it so you can find it again.
 <!-- latest:start -->
 | Skill | What it does for you | By | License |
 | :-- | :-- | :-- | :-- |
-| [**humanizer**](https://github.com/blader/humanizer/tree/HEAD/skills/humanizer) | Takes a draft that sounds like a robot wrote it and makes it sound like you again, without changing your facts, numbers or point. | blader | MIT |
-| [**internal-comms**](https://github.com/anthropics/skills/tree/HEAD/skills/internal-comms) | Gives your work updates, company newsletters and FAQ answers a clear shape, so you're not staring at a blank page on Friday afternoon. | anthropics | Apache-2.0 |
-| [**canvas-design**](https://github.com/anthropics/skills/tree/HEAD/skills/canvas-design) | Makes posters and other still artwork as PNG or PDF files, starting from a short design idea and then drawing it out. | anthropics | Apache-2.0 |
-| [**mcp-builder**](https://github.com/anthropics/skills/tree/HEAD/skills/mcp-builder) | A step by step guide for building an MCP server in Python or TypeScript, so Claude can work with a service or API you care about. | anthropics | Apache-2.0 |
-| [**teach**](https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/teach) | Turns a folder into your own little classroom, with short lessons, quizzes and notes on what you've learned so far. | mattpocock | MIT |
-| [**cold-email**](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/cold-email) | Helps you write short cold emails and follow-ups that sound like a person, and keep them out of the spam folder. | coreyhaines31 | MIT |
-| [**pricing**](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/pricing) | Helps you decide what to charge for software, how to split your plans, and how to raise prices without upsetting customers. | coreyhaines31 | MIT |
-| [**test-driven-development**](https://github.com/obra/superpowers/tree/HEAD/skills/test-driven-development) | Keeps Claude honest about testing: it writes a failing test first, watches it fail, and only then writes the code to make it pass. | obra | MIT |
-| [**playwright-cli**](https://github.com/microsoft/playwright-cli/tree/HEAD/skills/playwright-cli) | Lets Claude drive a real browser from the command line to click through your site, fill in forms and take screenshots. Needs the Playwright CLI. | microsoft | Apache-2.0 |
-| [**fp-check**](https://github.com/trailofbits/skills/tree/HEAD/plugins/fp-check/skills/fp-check) | Checks whether a reported security bug is real by tracing how input reaches it, then gives a true or false positive verdict with evidence. | trailofbits | CC-BY-SA-4.0 |
+| [**contract-review**](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/small-business/skills/contract-review) | Reads an NDA or vendor contract, points out the risky clauses in plain English and suggests what to ask for instead. It is a business read, not legal advice. | anthropics | Apache-2.0 |
+| [**invoice-chase**](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/small-business/skills/invoice-chase) | Finds overdue invoices and drafts reminders that are gentle for good customers and firmer for repeat late payers. Nothing goes out until you say so. | anthropics | Apache-2.0 |
+| [**slack-gif-creator**](https://github.com/anthropics/skills/tree/HEAD/skills/slack-gif-creator) | Makes small animated GIFs and emoji for Slack, with helpers for smooth motion and a check that the size is right. | anthropics | Apache-2.0 |
+| [**to-questionnaire**](https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/to-questionnaire) | When someone else holds the answers you need, this turns your open decision into a short questionnaire you can send them. | mattpocock | MIT |
+| [**pre-mortem**](https://github.com/phuryn/pm-skills/tree/HEAD/pm-execution/skills/pre-mortem) | Imagines your launch has failed and works backwards, sorting real risks from overblown ones and the worries nobody is saying out loud. | phuryn | MIT |
+| [**copy-editing**](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/copy-editing) | Tightens copy you already have in focused passes for clarity, proof and tone, without rewriting your message or making up numbers. | coreyhaines31 | MIT |
+| [**accessibility**](https://github.com/addyosmani/web-quality-skills/tree/HEAD/skills/accessibility) | Audits a web page against the WCAG 2.2 accessibility guidelines and shows how to fix problems with keyboard use, contrast, labels and screen readers. | addyosmani | MIT |
+| [**adding-dbt-unit-test**](https://github.com/dbt-labs/dbt-agent-skills/tree/HEAD/skills/dbt/skills/adding-dbt-unit-test) | Writes dbt unit tests with small mock inputs and expected rows, so you can check your SQL logic before it reaches the warehouse. | dbt-labs | Apache-2.0 |
+| [**stripe-best-practices**](https://github.com/stripe/ai/tree/HEAD/skills/stripe-best-practices) | Stripe's own guidance for picking the right API when you add payments, subscriptions, tax or marketplaces, with safe handling of keys and webhooks. | stripe | MIT |
+| [**verification-before-completion**](https://github.com/obra/superpowers/tree/HEAD/skills/verification-before-completion) | Stops Claude from saying something is fixed or passing until it has run the check and read the output. | obra | MIT |
 <!-- latest:end -->
 
 ## Browse by category
@@ -43,18 +43,18 @@ If it saves you an hour, star it so you can find it again.
 | Category | Skills | For when you want |
 | :-- | --: | :-- |
 | [AI and Agents](categories/ai-and-agents.md) | 2 | Build agents, MCP servers, prompts and more skills |
-| [Business and Finance](categories/business-and-finance.md) | 1 | Sales, operations, planning and money |
-| [Data and Databases](categories/data-and-databases.md) | 1 | SQL, schemas, pipelines and analysis |
-| [Debugging and Testing](categories/debugging-and-testing.md) | 2 | Find the bug, prove the fix |
-| [Design and Frontend](categories/design-and-frontend.md) | 1 | Interfaces that don't look like a template |
-| [Development](categories/development.md) | 2 | Frameworks, languages and code quality |
+| [Business and Finance](categories/business-and-finance.md) | 3 | Sales, operations, planning and money |
+| [Data and Databases](categories/data-and-databases.md) | 2 | SQL, schemas, pipelines and analysis |
+| [Debugging and Testing](categories/debugging-and-testing.md) | 3 | Find the bug, prove the fix |
+| [Design and Frontend](categories/design-and-frontend.md) | 2 | Interfaces that don't look like a template |
+| [Development](categories/development.md) | 3 | Frameworks, languages and code quality |
 | [Documents and Office](categories/documents-and-office.md) | 1 | PDFs, Word, Excel and slides |
 | [Marketing and SEO](categories/marketing-and-seo.md) | 2 | Traffic, copy and conversions |
-| [Media and Creative](categories/media-and-creative.md) | 1 | Video, images, audio and art |
-| [Planning and Productivity](categories/planning-and-productivity.md) | 2 | Think it through before you build it |
+| [Media and Creative](categories/media-and-creative.md) | 2 | Video, images, audio and art |
+| [Planning and Productivity](categories/planning-and-productivity.md) | 4 | Think it through before you build it |
 | [Research and Science](categories/research-and-science.md) | 1 | Papers, experiments and figures |
 | [Security](categories/security.md) | 2 | Reviews, audits and safer code |
-| [Writing and Content](categories/writing-and-content.md) | 2 | Drafts, docs and editing |
+| [Writing and Content](categories/writing-and-content.md) | 3 | Drafts, docs and editing |
 <!-- categories:end -->
 
 ## What's a skill?

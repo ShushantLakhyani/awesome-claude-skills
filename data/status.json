@@ -1,4 +1,6 @@
 {
-  "last_checked": "2026-12-30",
-  "changed": []
+  "last_checked": "2026-12-31",
+  "changed": [
+    "blader/humanizer/skills/humanizer"
+  ]
 }

@@ -2,6 +2,18 @@
 
 Interfaces that don't look like a template. [Back to the full list](../README.md) or [search everything](https://shushantlakhyani.github.io/awesome-claude-skills/).
 
+## accessibility
+
+Audits a web page against the WCAG 2.2 accessibility guidelines and shows how to fix problems with keyboard use, contrast, labels and screen readers.
+
+Try saying: *Can someone use our checkout with only a keyboard? Audit it.*
+
+```bash
+npx skills add addyosmani/web-quality-skills --skill accessibility -a claude-code
+```
+
+[Source](https://github.com/addyosmani/web-quality-skills/tree/HEAD/skills/accessibility) by addyosmani/web-quality-skills. MIT. No code files. Checked at [afa8da9](https://github.com/addyosmani/web-quality-skills/tree/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/accessibility) on 2026-12-31. Mentions installing packages.
+
 ## frontend-design
 
 Gives Claude the eye of a design lead, so your pages get their own type, color and layout instead of that same AI look.

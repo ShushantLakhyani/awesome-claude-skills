@@ -25,3 +25,15 @@ npx skills add obra/superpowers --skill test-driven-development -a claude-code
 ```
 
 [Source](https://github.com/obra/superpowers/tree/HEAD/skills/test-driven-development) by obra/superpowers. MIT. No code files. Checked at [522986d](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development) on 2026-12-30.
+
+## verification-before-completion
+
+Stops Claude from saying something is fixed or passing until it has run the check and read the output.
+
+Try saying: *Fix the failing login test and show me proof that it passes.*
+
+```bash
+npx skills add obra/superpowers --skill verification-before-completion -a claude-code
+```
+
+[Source](https://github.com/obra/superpowers/tree/HEAD/skills/verification-before-completion) by obra/superpowers. MIT. No code files. Checked at [522986d](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion) on 2026-12-31.

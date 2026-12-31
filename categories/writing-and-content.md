@@ -2,6 +2,18 @@
 
 Drafts, docs and editing. [Back to the full list](../README.md) or [search everything](https://shushantlakhyani.github.io/awesome-claude-skills/).
 
+## copy-editing
+
+Tightens copy you already have in focused passes for clarity, proof and tone, without rewriting your message or making up numbers.
+
+Try saying: *Edit my homepage text so it's clearer, but keep it sounding like us.*
+
+```bash
+npx skills add coreyhaines31/marketingskills --skill copy-editing -a claude-code
+```
+
+[Source](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/copy-editing) by coreyhaines31/marketingskills. MIT. No code files. Checked at [47035bb](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/copy-editing) on 2026-12-31.
+
 ## humanizer
 
 Takes a draft that sounds like a robot wrote it and makes it sound like you again, without changing your facts, numbers or point.
