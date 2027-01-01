@@ -468,5 +468,167 @@
     "summary": "Stops Claude from saying something is fixed or passing until it has run the check and read the output.",
     "try": "Fix the failing login test and show me proof that it passes.",
     "added": "2026-12-31"
+  },
+  {
+    "name": "difficult-workplace-conversations",
+    "repo": "softaworks/agent-toolkit",
+    "path": "skills/difficult-workplace-conversations",
+    "license": "MIT",
+    "files": 6,
+    "code_files": 0,
+    "notes": [],
+    "commit": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+    "sha256": "99dd7bca21e44da203b20e5a28da08a8dd0dbb90b73bcf55e3d341a1b6d7205f",
+    "category": "Planning and Productivity",
+    "summary": "Helps you get ready for a hard talk at work, from sorting out what actually happened to how to open, listen and follow up afterwards.",
+    "try": "I need to tell a teammate they keep missing deadlines. Help me prepare.",
+    "added": "2027-01-01"
+  },
+  {
+    "name": "call-prep",
+    "repo": "anthropics/knowledge-work-plugins",
+    "path": "sales/skills/call-prep",
+    "license": "Apache-2.0",
+    "files": 1,
+    "code_files": 0,
+    "notes": [],
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "sha256": "4f772694f3f8fc1ef0d8bb8bb868f6c44661160f57c99dd8c9ebf97f7fe2a947",
+    "category": "Business and Finance",
+    "summary": "Puts together a one page brief before a customer call, with who is attending, what has happened so far and good questions to ask.",
+    "try": "Prep me for tomorrow's call. Here are my notes and the last emails.",
+    "added": "2027-01-01"
+  },
+  {
+    "name": "customer-research",
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/customer-research",
+    "license": "MIT",
+    "files": 4,
+    "code_files": 0,
+    "notes": [],
+    "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+    "sha256": "b9f9c4bd9fe43e500258be5fac79e3b35a242914526e24dec812042267e40a06",
+    "category": "Marketing and SEO",
+    "summary": "Helps you find out what customers really think, from reading interviews and reviews to planning new ones, and says how sure you can be.",
+    "try": "Here are 12 support tickets and 5 reviews. What are people struggling with?",
+    "added": "2027-01-01"
+  },
+  {
+    "name": "mermaid-diagrams",
+    "repo": "softaworks/agent-toolkit",
+    "path": "skills/mermaid-diagrams",
+    "license": "MIT",
+    "files": 9,
+    "code_files": 0,
+    "notes": [
+      "Mentions installing packages"
+    ],
+    "commit": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+    "sha256": "79bca3c767a821a28aa7d83a9673010b2066afa4889923ea5946153c8967e824",
+    "category": "Documents and Office",
+    "summary": "Turns a description into a diagram written in Mermaid, such as a flowchart, sequence diagram or database map that GitHub can display.",
+    "try": "Draw a flowchart of how a refund request moves through our team.",
+    "added": "2027-01-01"
+  },
+  {
+    "name": "crafting-effective-readmes",
+    "repo": "softaworks/agent-toolkit",
+    "path": "skills/crafting-effective-readmes",
+    "license": "MIT",
+    "files": 14,
+    "code_files": 0,
+    "notes": [
+      "Mentions installing packages"
+    ],
+    "commit": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+    "sha256": "638b271fdc148249ed8896dbdcf15f9067a8d64ba7d2d82ec3e86f8d82831b51",
+    "category": "Writing and Content",
+    "summary": "Helps you write a README for the people who will actually read it, with templates for open source, team and personal projects.",
+    "try": "Write a README for this project so a new teammate can get it running.",
+    "added": "2027-01-01"
+  },
+  {
+    "name": "security-threat-model",
+    "repo": "openai/skills",
+    "path": "skills/.curated/security-threat-model",
+    "license": "Apache-2.0",
+    "files": 5,
+    "code_files": 0,
+    "notes": [],
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "sha256": "1283c0dd62a8104d9edda4583569b5d8510b4ddaa45120687c999250fd96bad2",
+    "category": "Security",
+    "summary": "Reads your code and writes a short threat model showing what is worth protecting, how someone could attack it and what to fix first.",
+    "try": "Threat model the upload service in this repo.",
+    "added": "2027-01-01"
+  },
+  {
+    "name": "gh-fix-ci",
+    "repo": "openai/skills",
+    "path": "skills/.curated/gh-fix-ci",
+    "license": "Apache-2.0",
+    "files": 6,
+    "code_files": 1,
+    "notes": [],
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "sha256": "7b326b4a2f0f5f85122144628ec02077e48841e0e0e82efce88b3415bcfb7c26",
+    "category": "DevOps and Cloud",
+    "summary": "Finds why the checks on your pull request are failing in GitHub Actions, shows the relevant log lines and fixes them once you approve. Needs the gh tool.",
+    "try": "The checks on my pull request are red. Find out why.",
+    "added": "2027-01-01"
+  },
+  {
+    "name": "netlify-deploy",
+    "repo": "netlify/context-and-tools",
+    "path": "skills/netlify-deploy",
+    "license": "MIT",
+    "files": 4,
+    "code_files": 0,
+    "notes": [
+      "Can read an API key or token"
+    ],
+    "commit": "ad0f24fd0e373f67a7db9d28b9dea81c6ca67aa6",
+    "sha256": "10594c29bc1a1fcdcd2a73051c78f3dccdd3ce333c39fd52a23e2093a78c1541",
+    "category": "DevOps and Cloud",
+    "summary": "Netlify's own guide to shipping a site, with preview links, settings for each branch and what to do when a deploy fails.",
+    "try": "Set up preview deploys for every pull request on my site.",
+    "added": "2027-01-01"
+  },
+  {
+    "name": "clickhouse-best-practices",
+    "repo": "ClickHouse/agent-skills",
+    "path": "skills/clickhouse-best-practices",
+    "license": "Apache-2.0",
+    "files": 44,
+    "code_files": 0,
+    "notes": [
+      "Mentions installing packages",
+      "Mentions network requests"
+    ],
+    "commit": "2ffc33593fe04ea9325a8e537b3839f6ebb7ad11",
+    "sha256": "6853eb24ea887712354bb70bc81700077a9593202214301c5aec6079d72f6882",
+    "category": "Data and Databases",
+    "summary": "ClickHouse's own rules for designing tables, writing queries and loading data, so Claude can check your setup and say which rule it broke.",
+    "try": "Review this ClickHouse table definition before we create it.",
+    "added": "2027-01-01"
+  },
+  {
+    "name": "react-email",
+    "repo": "resend/resend-skills",
+    "path": "skills/react-email",
+    "license": "MIT",
+    "files": 7,
+    "code_files": 0,
+    "notes": [
+      "Can read an API key or token",
+      "Mentions installing packages"
+    ],
+    "commit": "f3a860e377356ddd3de7f82da63409fedf59400b",
+    "sha256": "6316bdbe822e49f93a709e81bc011569d1a1ea20f7de78cd33ea8a0501ad79b7",
+    "category": "Design and Frontend",
+    "summary": "Builds HTML emails with React components that hold up across mail apps, like welcome notes, password resets and receipts.",
+    "try": "Make a welcome email with our logo and a verify button.",
+    "added": "2027-01-01"
   }
 ]

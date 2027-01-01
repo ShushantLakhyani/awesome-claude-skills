@@ -14,6 +14,18 @@ npx skills add dbt-labs/dbt-agent-skills --skill adding-dbt-unit-test -a claude-
 
 [Source](https://github.com/dbt-labs/dbt-agent-skills/tree/HEAD/skills/dbt/skills/adding-dbt-unit-test) by dbt-labs/dbt-agent-skills. Apache-2.0. No code files. Checked at [b8facde](https://github.com/dbt-labs/dbt-agent-skills/tree/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/adding-dbt-unit-test) on 2026-12-31.
 
+## clickhouse-best-practices
+
+ClickHouse's own rules for designing tables, writing queries and loading data, so Claude can check your setup and say which rule it broke.
+
+Try saying: *Review this ClickHouse table definition before we create it.*
+
+```bash
+npx skills add ClickHouse/agent-skills --skill clickhouse-best-practices -a claude-code
+```
+
+[Source](https://github.com/ClickHouse/agent-skills/tree/HEAD/skills/clickhouse-best-practices) by ClickHouse/agent-skills. Apache-2.0. No code files. Checked at [2ffc335](https://github.com/ClickHouse/agent-skills/tree/2ffc33593fe04ea9325a8e537b3839f6ebb7ad11/skills/clickhouse-best-practices) on 2027-01-01. Mentions installing packages. Mentions network requests.
+
 ## supabase-postgres-best-practices
 
 Postgres know-how from the Supabase team covering slow queries, indexes, table design and access rules. Works with any Postgres.

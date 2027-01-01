@@ -2,6 +2,18 @@
 
 Sales, operations, planning and money. [Back to the full list](../README.md) or [search everything](https://shushantlakhyani.github.io/awesome-claude-skills/).
 
+## call-prep
+
+Puts together a one page brief before a customer call, with who is attending, what has happened so far and good questions to ask.
+
+Try saying: *Prep me for tomorrow's call. Here are my notes and the last emails.*
+
+```bash
+npx skills add anthropics/knowledge-work-plugins --skill call-prep -a claude-code
+```
+
+[Source](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/sales/skills/call-prep) by anthropics/knowledge-work-plugins. Apache-2.0. No code files. Checked at [cda82fc](https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/call-prep) on 2027-01-01.
+
 ## contract-review
 
 Reads an NDA or vendor contract, points out the risky clauses in plain English and suggests what to ask for instead. It is a business read, not legal advice.

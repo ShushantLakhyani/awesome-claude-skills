@@ -2,6 +2,18 @@
 
 Think it through before you build it. [Back to the full list](../README.md) or [search everything](https://shushantlakhyani.github.io/awesome-claude-skills/).
 
+## difficult-workplace-conversations
+
+Helps you get ready for a hard talk at work, from sorting out what actually happened to how to open, listen and follow up afterwards.
+
+Try saying: *I need to tell a teammate they keep missing deadlines. Help me prepare.*
+
+```bash
+npx skills add softaworks/agent-toolkit --skill difficult-workplace-conversations -a claude-code
+```
+
+[Source](https://github.com/softaworks/agent-toolkit/tree/HEAD/skills/difficult-workplace-conversations) by softaworks/agent-toolkit. MIT. No code files. Checked at [3027f20](https://github.com/softaworks/agent-toolkit/tree/3027f20f3181758385a1bb8c022d4041dfb4de84/skills/difficult-workplace-conversations) on 2027-01-01.
+
 ## grilling
 
 Claude interviews you about your plan, question by question, until the weak spots are out in the open.

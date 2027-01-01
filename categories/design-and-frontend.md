@@ -25,3 +25,15 @@ npx skills add anthropics/skills --skill frontend-design -a claude-code
 ```
 
 [Source](https://github.com/anthropics/skills/tree/HEAD/skills/frontend-design) by anthropics/skills. Apache-2.0. No code files. Checked at [719bc4d](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design) on 2026-12-29.
+
+## react-email
+
+Builds HTML emails with React components that hold up across mail apps, like welcome notes, password resets and receipts.
+
+Try saying: *Make a welcome email with our logo and a verify button.*
+
+```bash
+npx skills add resend/resend-skills --skill react-email -a claude-code
+```
+
+[Source](https://github.com/resend/resend-skills/tree/HEAD/skills/react-email) by resend/resend-skills. MIT. No code files. Checked at [f3a860e](https://github.com/resend/resend-skills/tree/f3a860e377356ddd3de7f82da63409fedf59400b/skills/react-email) on 2027-01-01. Can read an API key or token. Mentions installing packages.

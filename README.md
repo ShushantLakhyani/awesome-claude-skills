@@ -9,7 +9,7 @@
 [![Search every Claude skill](docs/preview.png)](https://shushantlakhyani.github.io/awesome-claude-skills/)
 
 <!-- count:start -->
-**30 skills and counting.** Last update: 2026-12-31. Links last checked: 2026-12-31.
+**40 skills and counting.** Last update: 2027-01-01. Links last checked: 2027-01-01.
 <!-- count:end -->
 
 </div>
@@ -25,16 +25,16 @@ If it saves you an hour, star it so you can find it again.
 <!-- latest:start -->
 | Skill | What it does for you | By | License |
 | :-- | :-- | :-- | :-- |
-| [**contract-review**](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/small-business/skills/contract-review) | Reads an NDA or vendor contract, points out the risky clauses in plain English and suggests what to ask for instead. It is a business read, not legal advice. | anthropics | Apache-2.0 |
-| [**invoice-chase**](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/small-business/skills/invoice-chase) | Finds overdue invoices and drafts reminders that are gentle for good customers and firmer for repeat late payers. Nothing goes out until you say so. | anthropics | Apache-2.0 |
-| [**slack-gif-creator**](https://github.com/anthropics/skills/tree/HEAD/skills/slack-gif-creator) | Makes small animated GIFs and emoji for Slack, with helpers for smooth motion and a check that the size is right. | anthropics | Apache-2.0 |
-| [**to-questionnaire**](https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/to-questionnaire) | When someone else holds the answers you need, this turns your open decision into a short questionnaire you can send them. | mattpocock | MIT |
-| [**pre-mortem**](https://github.com/phuryn/pm-skills/tree/HEAD/pm-execution/skills/pre-mortem) | Imagines your launch has failed and works backwards, sorting real risks from overblown ones and the worries nobody is saying out loud. | phuryn | MIT |
-| [**copy-editing**](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/copy-editing) | Tightens copy you already have in focused passes for clarity, proof and tone, without rewriting your message or making up numbers. | coreyhaines31 | MIT |
-| [**accessibility**](https://github.com/addyosmani/web-quality-skills/tree/HEAD/skills/accessibility) | Audits a web page against the WCAG 2.2 accessibility guidelines and shows how to fix problems with keyboard use, contrast, labels and screen readers. | addyosmani | MIT |
-| [**adding-dbt-unit-test**](https://github.com/dbt-labs/dbt-agent-skills/tree/HEAD/skills/dbt/skills/adding-dbt-unit-test) | Writes dbt unit tests with small mock inputs and expected rows, so you can check your SQL logic before it reaches the warehouse. | dbt-labs | Apache-2.0 |
-| [**stripe-best-practices**](https://github.com/stripe/ai/tree/HEAD/skills/stripe-best-practices) | Stripe's own guidance for picking the right API when you add payments, subscriptions, tax or marketplaces, with safe handling of keys and webhooks. | stripe | MIT |
-| [**verification-before-completion**](https://github.com/obra/superpowers/tree/HEAD/skills/verification-before-completion) | Stops Claude from saying something is fixed or passing until it has run the check and read the output. | obra | MIT |
+| [**difficult-workplace-conversations**](https://github.com/softaworks/agent-toolkit/tree/HEAD/skills/difficult-workplace-conversations) | Helps you get ready for a hard talk at work, from sorting out what actually happened to how to open, listen and follow up afterwards. | softaworks | MIT |
+| [**call-prep**](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/sales/skills/call-prep) | Puts together a one page brief before a customer call, with who is attending, what has happened so far and good questions to ask. | anthropics | Apache-2.0 |
+| [**customer-research**](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/customer-research) | Helps you find out what customers really think, from reading interviews and reviews to planning new ones, and says how sure you can be. | coreyhaines31 | MIT |
+| [**mermaid-diagrams**](https://github.com/softaworks/agent-toolkit/tree/HEAD/skills/mermaid-diagrams) | Turns a description into a diagram written in Mermaid, such as a flowchart, sequence diagram or database map that GitHub can display. | softaworks | MIT |
+| [**crafting-effective-readmes**](https://github.com/softaworks/agent-toolkit/tree/HEAD/skills/crafting-effective-readmes) | Helps you write a README for the people who will actually read it, with templates for open source, team and personal projects. | softaworks | MIT |
+| [**security-threat-model**](https://github.com/openai/skills/tree/HEAD/skills/.curated/security-threat-model) | Reads your code and writes a short threat model showing what is worth protecting, how someone could attack it and what to fix first. | openai | Apache-2.0 |
+| [**gh-fix-ci**](https://github.com/openai/skills/tree/HEAD/skills/.curated/gh-fix-ci) | Finds why the checks on your pull request are failing in GitHub Actions, shows the relevant log lines and fixes them once you approve. Needs the gh tool. | openai | Apache-2.0 |
+| [**netlify-deploy**](https://github.com/netlify/context-and-tools/tree/HEAD/skills/netlify-deploy) | Netlify's own guide to shipping a site, with preview links, settings for each branch and what to do when a deploy fails. | netlify | MIT |
+| [**clickhouse-best-practices**](https://github.com/ClickHouse/agent-skills/tree/HEAD/skills/clickhouse-best-practices) | ClickHouse's own rules for designing tables, writing queries and loading data, so Claude can check your setup and say which rule it broke. | ClickHouse | Apache-2.0 |
+| [**react-email**](https://github.com/resend/resend-skills/tree/HEAD/skills/react-email) | Builds HTML emails with React components that hold up across mail apps, like welcome notes, password resets and receipts. | resend | MIT |
 <!-- latest:end -->
 
 ## Browse by category
@@ -43,18 +43,19 @@ If it saves you an hour, star it so you can find it again.
 | Category | Skills | For when you want |
 | :-- | --: | :-- |
 | [AI and Agents](categories/ai-and-agents.md) | 2 | Build agents, MCP servers, prompts and more skills |
-| [Business and Finance](categories/business-and-finance.md) | 3 | Sales, operations, planning and money |
-| [Data and Databases](categories/data-and-databases.md) | 2 | SQL, schemas, pipelines and analysis |
+| [Business and Finance](categories/business-and-finance.md) | 4 | Sales, operations, planning and money |
+| [Data and Databases](categories/data-and-databases.md) | 3 | SQL, schemas, pipelines and analysis |
 | [Debugging and Testing](categories/debugging-and-testing.md) | 3 | Find the bug, prove the fix |
-| [Design and Frontend](categories/design-and-frontend.md) | 2 | Interfaces that don't look like a template |
+| [Design and Frontend](categories/design-and-frontend.md) | 3 | Interfaces that don't look like a template |
 | [Development](categories/development.md) | 3 | Frameworks, languages and code quality |
-| [Documents and Office](categories/documents-and-office.md) | 1 | PDFs, Word, Excel and slides |
-| [Marketing and SEO](categories/marketing-and-seo.md) | 2 | Traffic, copy and conversions |
+| [DevOps and Cloud](categories/devops-and-cloud.md) | 2 | Deploys, infrastructure and monitoring |
+| [Documents and Office](categories/documents-and-office.md) | 2 | PDFs, Word, Excel and slides |
+| [Marketing and SEO](categories/marketing-and-seo.md) | 3 | Traffic, copy and conversions |
 | [Media and Creative](categories/media-and-creative.md) | 2 | Video, images, audio and art |
-| [Planning and Productivity](categories/planning-and-productivity.md) | 4 | Think it through before you build it |
+| [Planning and Productivity](categories/planning-and-productivity.md) | 5 | Think it through before you build it |
 | [Research and Science](categories/research-and-science.md) | 1 | Papers, experiments and figures |
-| [Security](categories/security.md) | 2 | Reviews, audits and safer code |
-| [Writing and Content](categories/writing-and-content.md) | 3 | Drafts, docs and editing |
+| [Security](categories/security.md) | 3 | Reviews, audits and safer code |
+| [Writing and Content](categories/writing-and-content.md) | 4 | Drafts, docs and editing |
 <!-- categories:end -->
 
 ## What's a skill?

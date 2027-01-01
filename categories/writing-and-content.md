@@ -14,6 +14,18 @@ npx skills add coreyhaines31/marketingskills --skill copy-editing -a claude-code
 
 [Source](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/copy-editing) by coreyhaines31/marketingskills. MIT. No code files. Checked at [47035bb](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/copy-editing) on 2026-12-31.
 
+## crafting-effective-readmes
+
+Helps you write a README for the people who will actually read it, with templates for open source, team and personal projects.
+
+Try saying: *Write a README for this project so a new teammate can get it running.*
+
+```bash
+npx skills add softaworks/agent-toolkit --skill crafting-effective-readmes -a claude-code
+```
+
+[Source](https://github.com/softaworks/agent-toolkit/tree/HEAD/skills/crafting-effective-readmes) by softaworks/agent-toolkit. MIT. No code files. Checked at [3027f20](https://github.com/softaworks/agent-toolkit/tree/3027f20f3181758385a1bb8c022d4041dfb4de84/skills/crafting-effective-readmes) on 2027-01-01. Mentions installing packages.
+
 ## humanizer
 
 Takes a draft that sounds like a robot wrote it and makes it sound like you again, without changing your facts, numbers or point.

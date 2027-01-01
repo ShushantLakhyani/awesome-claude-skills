@@ -14,6 +14,18 @@ npx skills add coreyhaines31/marketingskills --skill cold-email -a claude-code
 
 [Source](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/cold-email) by coreyhaines31/marketingskills. MIT. No code files. Checked at [47035bb](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/cold-email) on 2026-12-30.
 
+## customer-research
+
+Helps you find out what customers really think, from reading interviews and reviews to planning new ones, and says how sure you can be.
+
+Try saying: *Here are 12 support tickets and 5 reviews. What are people struggling with?*
+
+```bash
+npx skills add coreyhaines31/marketingskills --skill customer-research -a claude-code
+```
+
+[Source](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/customer-research) by coreyhaines31/marketingskills. MIT. No code files. Checked at [47035bb](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/customer-research) on 2027-01-01.
+
 ## seo-audit
 
 Works through why a site isn't ranking, from crawling and speed to titles and content, and tells you what to fix first.
