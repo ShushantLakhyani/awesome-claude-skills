@@ -9,7 +9,7 @@
 [![Search every Claude skill](docs/preview.png)](https://shushantlakhyani.github.io/awesome-claude-skills/)
 
 <!-- count:start -->
-**40 skills and counting.** Last update: 2027-01-01. Links last checked: 2027-01-01.
+**50 skills and counting.** Last update: 2027-01-02. Links last checked: 2027-01-02.
 <!-- count:end -->
 
 </div>
@@ -25,16 +25,16 @@ If it saves you an hour, star it so you can find it again.
 <!-- latest:start -->
 | Skill | What it does for you | By | License |
 | :-- | :-- | :-- | :-- |
-| [**difficult-workplace-conversations**](https://github.com/softaworks/agent-toolkit/tree/HEAD/skills/difficult-workplace-conversations) | Helps you get ready for a hard talk at work, from sorting out what actually happened to how to open, listen and follow up afterwards. | softaworks | MIT |
-| [**call-prep**](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/sales/skills/call-prep) | Puts together a one page brief before a customer call, with who is attending, what has happened so far and good questions to ask. | anthropics | Apache-2.0 |
-| [**customer-research**](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/customer-research) | Helps you find out what customers really think, from reading interviews and reviews to planning new ones, and says how sure you can be. | coreyhaines31 | MIT |
-| [**mermaid-diagrams**](https://github.com/softaworks/agent-toolkit/tree/HEAD/skills/mermaid-diagrams) | Turns a description into a diagram written in Mermaid, such as a flowchart, sequence diagram or database map that GitHub can display. | softaworks | MIT |
-| [**crafting-effective-readmes**](https://github.com/softaworks/agent-toolkit/tree/HEAD/skills/crafting-effective-readmes) | Helps you write a README for the people who will actually read it, with templates for open source, team and personal projects. | softaworks | MIT |
-| [**security-threat-model**](https://github.com/openai/skills/tree/HEAD/skills/.curated/security-threat-model) | Reads your code and writes a short threat model showing what is worth protecting, how someone could attack it and what to fix first. | openai | Apache-2.0 |
-| [**gh-fix-ci**](https://github.com/openai/skills/tree/HEAD/skills/.curated/gh-fix-ci) | Finds why the checks on your pull request are failing in GitHub Actions, shows the relevant log lines and fixes them once you approve. Needs the gh tool. | openai | Apache-2.0 |
-| [**netlify-deploy**](https://github.com/netlify/context-and-tools/tree/HEAD/skills/netlify-deploy) | Netlify's own guide to shipping a site, with preview links, settings for each branch and what to do when a deploy fails. | netlify | MIT |
-| [**clickhouse-best-practices**](https://github.com/ClickHouse/agent-skills/tree/HEAD/skills/clickhouse-best-practices) | ClickHouse's own rules for designing tables, writing queries and loading data, so Claude can check your setup and say which rule it broke. | ClickHouse | Apache-2.0 |
-| [**react-email**](https://github.com/resend/resend-skills/tree/HEAD/skills/react-email) | Builds HTML emails with React components that hold up across mail apps, like welcome notes, password resets and receipts. | resend | MIT |
+| [**audit-xls**](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/model-builder/skills/audit-xls) | Checks a spreadsheet for broken formulas, hard-coded numbers and totals that do not tie out, then lists each problem cell before changing anything. | anthropics | Apache-2.0 |
+| [**3-statement-model**](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/model-builder/skills/3-statement-model) | Fills in a three statement financial model template with live formulas, pausing after each stage so you can check that it balances. | anthropics | Apache-2.0 |
+| [**career-document-architect**](https://github.com/lyndonkl/claude/tree/HEAD/skills/career-document-architect) | Drafts or reviews the documents for academic applications, such as research and teaching statements and CVs, against what the call asks for. | lyndonkl | MIT |
+| [**animation-vocabulary**](https://github.com/emilkowalski/skills/tree/HEAD/skills/animation-vocabulary) | Gives you the proper name for a movement you can only describe, so you know what to ask a designer or Claude for. | emilkowalski | MIT |
+| [**gsap-scrolltrigger**](https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-scrolltrigger) | GSAP's own guide to animations that respond to scrolling, including pinned sections, parallax and sideways scroll effects. | greensock | MIT |
+| [**diagnosing-bugs**](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/diagnosing-bugs) | Makes Claude build a quick test that reproduces your bug before it guesses at a cause, then narrow it down one step at a time. | mattpocock | MIT |
+| [**launch**](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/launch) | Helps you plan a product or feature launch, from checking it is ready to choosing channels, Product Hunt preparation and what to do afterwards. | coreyhaines31 | MIT |
+| [**interview-me**](https://github.com/addyosmani/agent-skills/tree/HEAD/skills/interview-me) | Asks you one question at a time, each with its best guess, until it is clear what you really want before anything gets made. | addyosmani | MIT |
+| [**prisma-client-api**](https://github.com/prisma/skills/tree/HEAD/prisma-client-api) | Prisma's own reference for reading and writing data with Prisma Client, including filters, relations, transactions and safe raw SQL. | prisma | MIT |
+| [**variant-analysis**](https://github.com/trailofbits/skills/tree/HEAD/plugins/variant-analysis/skills/variant-analysis) | Once you have found one bug, this helps you hunt down its cousins elsewhere in the code and decide which ones are real. | trailofbits | CC-BY-SA-4.0 |
 <!-- latest:end -->
 
 ## Browse by category
@@ -43,19 +43,19 @@ If it saves you an hour, star it so you can find it again.
 | Category | Skills | For when you want |
 | :-- | --: | :-- |
 | [AI and Agents](categories/ai-and-agents.md) | 2 | Build agents, MCP servers, prompts and more skills |
-| [Business and Finance](categories/business-and-finance.md) | 4 | Sales, operations, planning and money |
-| [Data and Databases](categories/data-and-databases.md) | 3 | SQL, schemas, pipelines and analysis |
-| [Debugging and Testing](categories/debugging-and-testing.md) | 3 | Find the bug, prove the fix |
-| [Design and Frontend](categories/design-and-frontend.md) | 3 | Interfaces that don't look like a template |
+| [Business and Finance](categories/business-and-finance.md) | 6 | Sales, operations, planning and money |
+| [Data and Databases](categories/data-and-databases.md) | 4 | SQL, schemas, pipelines and analysis |
+| [Debugging and Testing](categories/debugging-and-testing.md) | 4 | Find the bug, prove the fix |
+| [Design and Frontend](categories/design-and-frontend.md) | 5 | Interfaces that don't look like a template |
 | [Development](categories/development.md) | 3 | Frameworks, languages and code quality |
 | [DevOps and Cloud](categories/devops-and-cloud.md) | 2 | Deploys, infrastructure and monitoring |
 | [Documents and Office](categories/documents-and-office.md) | 2 | PDFs, Word, Excel and slides |
-| [Marketing and SEO](categories/marketing-and-seo.md) | 3 | Traffic, copy and conversions |
+| [Marketing and SEO](categories/marketing-and-seo.md) | 4 | Traffic, copy and conversions |
 | [Media and Creative](categories/media-and-creative.md) | 2 | Video, images, audio and art |
-| [Planning and Productivity](categories/planning-and-productivity.md) | 5 | Think it through before you build it |
+| [Planning and Productivity](categories/planning-and-productivity.md) | 6 | Think it through before you build it |
 | [Research and Science](categories/research-and-science.md) | 1 | Papers, experiments and figures |
-| [Security](categories/security.md) | 3 | Reviews, audits and safer code |
-| [Writing and Content](categories/writing-and-content.md) | 4 | Drafts, docs and editing |
+| [Security](categories/security.md) | 4 | Reviews, audits and safer code |
+| [Writing and Content](categories/writing-and-content.md) | 5 | Drafts, docs and editing |
 <!-- categories:end -->
 
 ## What's a skill?

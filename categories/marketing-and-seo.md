@@ -26,6 +26,18 @@ npx skills add coreyhaines31/marketingskills --skill customer-research -a claude
 
 [Source](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/customer-research) by coreyhaines31/marketingskills. MIT. No code files. Checked at [47035bb](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/customer-research) on 2027-01-01.
 
+## launch
+
+Helps you plan a product or feature launch, from checking it is ready to choosing channels, Product Hunt preparation and what to do afterwards.
+
+Try saying: *We ship our booking app in six weeks. Help me plan the launch.*
+
+```bash
+npx skills add coreyhaines31/marketingskills --skill launch -a claude-code
+```
+
+[Source](https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/launch) by coreyhaines31/marketingskills. MIT. No code files. Checked at [47035bb](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234/skills/launch) on 2027-01-02.
+
 ## seo-audit
 
 Works through why a site isn't ranking, from crawling and speed to titles and content, and tells you what to fix first.

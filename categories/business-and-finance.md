@@ -2,6 +2,30 @@
 
 Sales, operations, planning and money. [Back to the full list](../README.md) or [search everything](https://shushantlakhyani.github.io/awesome-claude-skills/).
 
+## 3-statement-model
+
+Fills in a three statement financial model template with live formulas, pausing after each stage so you can check that it balances.
+
+Try saying: *Fill in this model template using our last three years of accounts.*
+
+```bash
+npx skills add anthropics/financial-services --skill 3-statement-model -a claude-code
+```
+
+[Source](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/model-builder/skills/3-statement-model) by anthropics/financial-services. Apache-2.0. No code files. Checked at [18162e3](https://github.com/anthropics/financial-services/tree/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/agent-plugins/model-builder/skills/3-statement-model) on 2027-01-02.
+
+## audit-xls
+
+Checks a spreadsheet for broken formulas, hard-coded numbers and totals that do not tie out, then lists each problem cell before changing anything.
+
+Try saying: *My budget sheet totals look wrong. Can you check the formulas?*
+
+```bash
+npx skills add anthropics/financial-services --skill audit-xls -a claude-code
+```
+
+[Source](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/model-builder/skills/audit-xls) by anthropics/financial-services. Apache-2.0. No code files. Checked at [18162e3](https://github.com/anthropics/financial-services/tree/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/agent-plugins/model-builder/skills/audit-xls) on 2027-01-02.
+
 ## call-prep
 
 Puts together a one page brief before a customer call, with who is attending, what has happened so far and good questions to ask.

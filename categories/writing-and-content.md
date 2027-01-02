@@ -2,6 +2,18 @@
 
 Drafts, docs and editing. [Back to the full list](../README.md) or [search everything](https://shushantlakhyani.github.io/awesome-claude-skills/).
 
+## career-document-architect
+
+Drafts or reviews the documents for academic applications, such as research and teaching statements and CVs, against what the call asks for.
+
+Try saying: *Review my teaching statement against this job advert.*
+
+```bash
+npx skills add lyndonkl/claude --skill career-document-architect -a claude-code
+```
+
+[Source](https://github.com/lyndonkl/claude/tree/HEAD/skills/career-document-architect) by lyndonkl/claude. MIT. No code files. Checked at [e979c2d](https://github.com/lyndonkl/claude/tree/e979c2d14995be01608e6040aa43315f9e612e40/skills/career-document-architect) on 2027-01-02.
+
 ## copy-editing
 
 Tightens copy you already have in focused passes for clarity, proof and tone, without rewriting your message or making up numbers.

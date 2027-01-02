@@ -2,6 +2,18 @@
 
 Find the bug, prove the fix. [Back to the full list](../README.md) or [search everything](https://shushantlakhyani.github.io/awesome-claude-skills/).
 
+## diagnosing-bugs
+
+Makes Claude build a quick test that reproduces your bug before it guesses at a cause, then narrow it down one step at a time.
+
+Try saying: *Diagnose why the export button sometimes does nothing.*
+
+```bash
+npx skills add mattpocock/skills --skill diagnosing-bugs -a claude-code
+```
+
+[Source](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/diagnosing-bugs) by mattpocock/skills. MIT. 1 code file, read them first. Checked at [558baad](https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/diagnosing-bugs) on 2027-01-02.
+
 ## systematic-debugging
 
 Stops Claude from guessing at fixes. It has to find the root cause first, then change one thing and prove it worked.

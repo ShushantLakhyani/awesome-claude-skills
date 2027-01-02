@@ -26,6 +26,18 @@ npx skills add mattpocock/skills --skill grilling -a claude-code
 
 [Source](https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/grilling) by mattpocock/skills. MIT. No code files. Checked at [558baad](https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/grilling) on 2026-12-29.
 
+## interview-me
+
+Asks you one question at a time, each with its best guess, until it is clear what you really want before anything gets made.
+
+Try saying: *Interview me before you plan this: I want a dashboard for my shop.*
+
+```bash
+npx skills add addyosmani/agent-skills --skill interview-me -a claude-code
+```
+
+[Source](https://github.com/addyosmani/agent-skills/tree/HEAD/skills/interview-me) by addyosmani/agent-skills. MIT. No code files. Checked at [abeb209](https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/interview-me) on 2027-01-02.
+
 ## pre-mortem
 
 Imagines your launch has failed and works backwards, sorting real risks from overblown ones and the worries nobody is saying out loud.
